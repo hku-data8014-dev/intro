@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DATA8014 · Principles of Deep Representation Learning · HKU</title>
+    <meta
+      name="description"
+      content="DATA8014 at the University of Hong Kong: the principles of deep representation learning, from linear models to white-box transformers. Schedule, readings, lecture recordings and the teaching team."
+    />
+    <meta property="og:title" content="DATA8014 · Principles of Deep Representation Learning" />
+    <meta
+      property="og:description"
+      content="A course at the HKU Institute of Data Science, taught by Prof. Yi Ma. Lecture recordings, schedule, readings, and CourseDock, the platform it ran on."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://intro.data8014.com/" />
+    <meta property="og:image" content="https://intro.data8014.com/assets/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+    <meta name="theme-color" content="#3D47C4" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="topnav" aria-label="Site">
+      <a class="topnav__brand" href="#top"><img src="assets/logo.svg" alt="" /><span class="wordmark">DATA <em>8014</em></span></a>
+      <div class="topnav__links">
+        <a href="#about">About</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#assessment">Assessment</a>
+        <a href="#team">Team</a>
+        <a href="#coursedock">CourseDock</a>
+        <a href="https://b23.tv/2ipUYrU" rel="noopener">Videos</a>
+      </div>
+    </nav>
+
+    <main id="top">
+      <header class="hero">
+        <svg class="hero__mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path class="curve" d="M2.5 17C8 3 14 21 21.5 5" />
+          <circle cx="2.5" cy="17" r="1.8" />
+          <circle cx="11.3" cy="11.8" r="1.8" />
+          <circle cx="21.5" cy="5" r="1.8" />
+          <circle class="alt" cx="7" cy="6.5" r="1.5" />
+          <circle class="alt" cx="17" cy="17.5" r="1.5" />
+        </svg>
+        <p class="hero__meta">HKU DATA8014 · Fall 2026</p>
+        <h1 class="hero__title">Principles of Deep Representation Learning</h1>
+        <p class="hero__people"><span class="hero__label">Instructor:</span> Prof. Yi Ma</p>
+        <p class="hero__affil">Institute of Data Science, The University of Hong Kong</p>
+        <nav class="hero__links" aria-label="Course resources">
+          <a class="btn" href="https://b23.tv/2ipUYrU" rel="noopener">Bilibili</a>
+          <a class="btn" href="https://www.youtube.com/playlist?list=PLXhqFxUNuBrg" rel="noopener">YouTube</a>
+          <a class="btn" href="https://ma-lab-berkeley.github.io/deep-representation-learning-book/" rel="noopener">Textbook</a>
+          <a class="btn" href="https://data8014.com/" rel="noopener">Course platform</a>
+          <a class="btn" href="https://github.com/hku-data8014-dev/coursedock" rel="noopener">GitHub</a>
+        </nav>
+      </header>
+
+      <div class="layout">
+        <nav class="toc" aria-label="Contents">
+          <ol>
+            <li><a href="#about">About</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+            <li><a href="#readings">Readings</a></li>
+            <li><a href="#assessment">Assessment</a></li>
+            <li><a href="#team">Teaching team</a></li>
+            <li><a href="#coursedock">Run on CourseDock</a></li>
+            <li><a href="#acknowledgements">Acknowledgements</a></li>
+          </ol>
+        </nav>
+
+        <article class="article">
+          <section id="about" class="section">
+            <h2>About the course</h2>
+            <p>
+              DATA8014 studies how deep networks learn representations of data with low-dimensional structure. It follows
+              the textbook
+              <a href="https://ma-lab-berkeley.github.io/deep-representation-learning-book/" rel="noopener"
+                ><em>Principles and Practice of Deep Representation Learning</em></a
+              >: starting from linear and mixed linear models, it builds the optimization foundations, derives deep
+              networks, white-box transformers among them, from compression and rate reduction, and ends with inference
+              and real-world data.
+            </p>
+            <p>
+              The Fall 2026 run was a pilot of the course in the era of AI agents, taken by about 230 students at four
+              institutes: the University of Hong Kong, Shenzhen Loop Area Institute (SLAI), Shanghai Innovation Institute
+              (SII) and Beijing Zhongguancun Academy (BZA).
+            </p>
+            <aside class="callout">
+              <p class="callout__head">AI in the course</p>
+              <p>
+                Students could use AI fully in both the assignments and the exam. What we value is their engagement as
+                they work with it.
+              </p>
+              <p>
+                We are working on open-sourcing our assignments and grading rubrics, and will post updates here.
+              </p>
+            </aside>
+            <table class="table facts">
+              <tbody>
+                <tr><th scope="row">Time</th><td>Wednesdays, 9:30 AM – 12:20 PM (Hong Kong time)</td></tr>
+                <tr><th scope="row">Dates</th><td>September 2 – December 2, 2026</td></tr>
+                <tr><th scope="row">Venue</th><td>HKU IDS P603 Seminar Room, Graduate House</td></tr>
+                <tr>
+                  <th scope="row">Prerequisites</th>
+                  <td>
+                    Undergraduate linear algebra, statistics and deep learning. Signal processing, optimization,
+                    information theory and control theory help.
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Recordings</th>
+                  <td>
+                    <a href="https://b23.tv/2ipUYrU" rel="noopener">Bilibili</a> ·
+                    <a href="https://www.youtube.com/playlist?list=PLXhqFxUNuBrg" rel="noopener">YouTube</a>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Contact</th>
+                  <td><a href="mailto:data8014@agentmail.to">data8014@agentmail.to</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+
+          <section id="schedule" class="section">
+            <h2>Schedule</h2>
+            <p>
+              Twelve lectures, two guest lectures and a homework exam, with project presentations in the middle and at
+              the end of the term. Lecture recordings are on
+              <a href="https://b23.tv/2ipUYrU" rel="noopener">Bilibili</a> and
+              <a href="https://www.youtube.com/playlist?list=PLXhqFxUNuBrg" rel="noopener">YouTube</a>.
+            </p>
+            <table class="table sched">
+              <thead>
+                <tr><th scope="col" class="num">#</th><th scope="col" class="date">Date</th><th scope="col">Topic</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="num">1</td><td class="date">Sep 2</td><td>Pursuing the Nature of Intelligence</td></tr>
+                <tr><td class="num">2</td><td class="date">Sep 9</td><td>Analytic Approach and Linear Models</td></tr>
+                <tr><td class="num">3</td><td class="date">Sep 16</td><td>Learning Linear and Mixed Linear Models</td></tr>
+                <tr><td class="num">4</td><td class="date">Sep 23</td><td>Optimization Foundations of Deep Representation Learning</td></tr>
+                <tr><td class="num">5</td><td class="date">Sep 30</td><td>Learning Low-Dimensional Distributions via Denoising</td></tr>
+                <tr><td class="num">6</td><td class="date">Oct 7</td><td>Lossy Compression and Maximizing Information Gain</td></tr>
+                <tr><td class="num">7</td><td class="date">Oct 14</td><td>Deep Networks from Maximizing Rate Reduction</td></tr>
+                <tr><td class="num">8</td><td class="date">Oct 21</td><td>White-Box Transformers via Sparse Rate Reduction</td></tr>
+                <tr><td class="num">9</td><td class="date">Oct 28</td><td>Self-Consistent Representations via Compressive Closed-Loop Transcription</td></tr>
+                <tr class="is-event"><td class="num">★</td><td class="date">Nov 4</td><td>Project proposal presentations</td></tr>
+                <tr><td class="num">10</td><td class="date">Nov 4</td><td>Inference with Learned Low-Dimensional Distributions</td></tr>
+                <tr><td class="num">11</td><td class="date">Nov 11</td><td>Learning Deep Representations for Real-World Data</td></tr>
+                <tr><td class="num">12</td><td class="date">Nov 18</td><td>Summary and Future of the Study of Intelligence</td></tr>
+                <tr><td class="num">13–14</td><td class="date">Nov 25</td><td>Two guest lectures by leading researchers</td></tr>
+                <tr class="is-event"><td class="num">★</td><td class="date">Dec 2</td><td>Course summary and homework exam</td></tr>
+                <tr class="is-event"><td class="num">★</td><td class="date">Dec 4, 8</td><td>Final project presentations</td></tr>
+              </tbody>
+            </table>
+          </section>
+
+          <section id="readings" class="section">
+            <h2>Readings</h2>
+            <aside class="callout">
+              <p class="callout__head">Textbook</p>
+              <p>
+                <a href="https://ma-lab-berkeley.github.io/deep-representation-learning-book/" rel="noopener"
+                  ><strong>Principles and Practice of Deep Representation Learning</strong></a
+                >, free online. Its
+                <a href="https://ma-lab-berkeley.github.io/deep-representation-learning-book/community.html" rel="noopener"
+                  >community page</a
+                >
+                lists earlier courses and tutorials built on the book.
+              </p>
+            </aside>
+            <p>For background, the course library also holds:</p>
+            <ul>
+              <li>
+                John Wright and Yi Ma,
+                <a href="https://book-wright-ma.github.io/" rel="noopener"
+                  ><em>High-Dimensional Data Analysis with Low-Dimensional Models</em></a
+                >
+              </li>
+              <li>
+                Stephen Boyd and Lieven Vandenberghe,
+                <a href="https://web.stanford.edu/~boyd/vmls/" rel="noopener"
+                  ><em>Introduction to Applied Linear Algebra</em></a
+                >
+                and <a href="https://web.stanford.edu/~boyd/cvxbook/" rel="noopener"><em>Convex Optimization</em></a>
+              </li>
+              <li>Christopher Bishop, <em>Pattern Recognition and Machine Learning</em></li>
+              <li>
+                David MacKay,
+                <a href="https://www.inference.org.uk/itila/book.html" rel="noopener"
+                  ><em>Information Theory, Inference, and Learning Algorithms</em></a
+                >
+              </li>
+              <li>Thomas Cover and Joy Thomas, <em>Elements of Information Theory</em></li>
+              <li>
+                Simon Prince,
+                <a href="https://udlbook.github.io/udlbook/" rel="noopener"><em>Understanding Deep Learning</em></a>
+              </li>
+              <li>
+                Aston Zhang, Zachary Lipton, Mu Li and Alexander Smola,
+                <a href="https://d2l.ai/" rel="noopener"><em>Dive into Deep Learning</em></a>
+              </li>
+            </ul>
+          </section>
+
+          <section id="assessment" class="section">
+            <h2>Assessment</h2>
+            <ul class="weights">
+              <li><strong>60%</strong>Homework: theory and implementation on frontier research in representation learning</li>
+              <li><strong>40%</strong>Final project: an open-ended research project on a course topic</li>
+              <li><strong>+10%</strong>Attendance bonus</li>
+            </ul>
+            <table class="table">
+              <thead>
+                <tr><th scope="col">Milestone</th><th scope="col" class="date">Released</th><th scope="col" class="date">Due</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Homework 0</th><td class="date">Sep 9</td><td class="date">Sep 16</td></tr>
+                <tr><th scope="row">Homework 1</th><td class="date">Sep 17</td><td class="date">Oct 1</td></tr>
+                <tr><th scope="row">Homework 2</th><td class="date">Oct 1</td><td class="date">Oct 17</td></tr>
+                <tr><th scope="row">Homework 3</th><td class="date">Oct 17</td><td class="date">Oct 31</td></tr>
+                <tr><th scope="row">Homework 4</th><td class="date">Nov 3</td><td class="date">Nov 19</td></tr>
+                <tr><th scope="row">Homework exam</th><td class="date">—</td><td class="date">Dec 2</td></tr>
+                <tr class="is-event"><th scope="row">Project proposal presentations</th><td class="date">—</td><td class="date">Nov 4</td></tr>
+                <tr class="is-event"><th scope="row">Final project presentations</th><td class="date">—</td><td class="date">Dec 4, 8</td></tr>
+              </tbody>
+            </table>
+            <p class="note">
+              Homework is due at 23:59 Hong Kong time. The homework exam is closed-book and taken on the course platform,
+              with one session per problem.
+            </p>
+          </section>
+
+          <section id="team" class="section">
+            <h2>Teaching team</h2>
+            <ul class="people breakout">
+              <li>
+                <a class="name" href="https://people.eecs.berkeley.edu/~yima/" rel="noopener">Prof. Yi Ma</a>
+                <span class="role">Instructor</span>
+              </li>
+              <li>
+                <a class="name" href="https://tianzhechu.com/" rel="noopener">Tianzhe Chu</a>
+                <span class="role">Teaching assistant</span>
+              </li>
+              <li>
+                <a class="name" href="https://heimine.github.io/" rel="noopener">Xiao Li</a>
+                <span class="role">Teaching assistant</span>
+              </li>
+              <li>
+                <a class="name" href="https://chenyu-wang567.github.io/" rel="noopener">Chenyu Wang</a>
+                <span class="role">Teaching assistant</span>
+              </li>
+              <li>
+                <a class="name" href="https://ren-xubin.github.io/" rel="noopener">Xubin Ren</a>
+                <span class="role">Teaching assistant</span>
+              </li>
+            </ul>
+          </section>
+
+          <section id="coursedock" class="section">
+            <h2>Run on CourseDock</h2>
+            <p>
+              The course ran on CourseDock, an open-source, agent-friendly course platform that the teaching team built
+              for DATA8014. Here it is in under a minute.
+            </p>
+            <figure class="video breakout">
+              <video
+                src="assets/coursedock.mp4"
+                poster="assets/coursedock-poster.jpg"
+                width="1920"
+                height="1080"
+                controls
+                preload="metadata"
+                playsinline
+              ></video>
+              <figcaption>Introducing CourseDock (0:54). The students and chats in the video are made up.</figcaption>
+            </figure>
+            <p>Besides CourseDock, three services kept the course running:</p>
+            <ol>
+              <li>
+                <strong>Model tokens</strong> from our sponsors
+                <a href="https://easyrouter.io/" rel="noopener">EasyRouter</a> and
+                <a href="https://www.moonshot.ai/" rel="noopener">Moonshot&nbsp;AI</a>.
+              </li>
+              <li>
+                <strong>A cloud machine</strong> for the course platform: one
+                <a href="https://aws.amazon.com/ec2/" rel="noopener">AWS EC2</a> <code>t3.xlarge</code> in Hong Kong
+                (4 vCPUs, 16 GiB memory) served about 230 students and 9 TAs. Any cloud service with a machine of this
+                size will do.
+              </li>
+              <li>
+                <strong>Email</strong> through <a href="https://www.agentmail.to/" rel="noopener">AgentMail</a>, at
+                data8014@agentmail.to, for course email and account registration.
+              </li>
+            </ol>
+          </section>
+
+          <section id="acknowledgements" class="section">
+            <h2>Acknowledgements</h2>
+            <p>
+              We gratefully acknowledge all the students and teaching staff from HKU, BZA, SII and SLAI for their
+              engagement in the pilot run of the course.
+            </p>
+            <p>
+              We also thank
+              <a href="https://datascience.hku.hk/" rel="noopener">HKU IDS</a>,
+              <a href="https://easyrouter.io/" rel="noopener">EasyRouter</a> and
+              <a href="https://www.moonshot.ai/" rel="noopener">Moonshot&nbsp;AI</a> for sponsoring the pilot run.
+            </p>
+            <div class="sponsors breakout">
+              <a class="sponsor" href="https://datascience.hku.hk/" rel="noopener"
+                ><img src="assets/sponsors/hku-ids.png" height="50" alt="HKU Musketeers Foundation Institute of Data Science"
+              /></a>
+              <a class="sponsor" href="https://easyrouter.io/" rel="noopener"
+                ><img src="assets/sponsors/easyrouter.png" width="46" height="46" alt="" /><span>EasyRouter</span></a
+              >
+              <a class="sponsor" href="https://www.moonshot.ai/" rel="noopener"
+                ><img class="sponsor__tile" src="assets/sponsors/moonshot.jpg" width="46" height="46" alt="" /><span
+                  >Moonshot AI</span
+                ></a
+              >
+            </div>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 DATA8014 Teaching Team, The University of Hong Kong.</p>
+    </footer>
+
+    <script src="toc.js"></script>
+  </body>
+</html>
