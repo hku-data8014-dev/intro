@@ -573,10 +573,6 @@ code {
   display: block;
   width: auto;
 }
-.sponsor__tile {
-  border-radius: 30%; /* clips the white corners of the square picture */
-  box-shadow: 0 0 0 1px var(--line);
-}
 
 /* ---------------------------------------------------------------- footer */
 .footer {
